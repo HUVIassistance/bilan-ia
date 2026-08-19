@@ -164,11 +164,28 @@ export default function App() {
 
           {/* Copyright information */}
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-300 font-light">
-            <p>© 2026 Bilan IA - Propulsé par Huvi Optimisation. Tous droits réservés.</p>
-            <div className="flex gap-6">
-              <a href="#" className="hover:text-gray-300 transition-colors">Politique de confidentialité</a>
-              <a href="#" className="hover:text-gray-300 transition-colors">Charte de sécurité</a>
-              <a href="#" className="hover:text-gray-300 transition-colors">Mentions légales</a>
+            <p>
+              © 2026 Bilan IA - Propulsé par{" "}
+              <a
+                href="https://www.huvioptimisation.com/"
+                rel="noopener noreferrer"
+                className="text-gray-300 hover:text-[#F47B20] transition-colors"
+              >
+                HUVI Optimisation
+              </a>
+              . Tous droits réservés.
+            </p>
+            <div className="flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+              <a
+                href="https://www.huvioptimisation.com/ressources/"
+                rel="noopener noreferrer"
+                className="text-gray-300 hover:text-[#F47B20] transition-colors"
+              >
+                Guides & ressources
+              </a>
+              <span>Politique de confidentialité</span>
+              <span>Charte de sécurité</span>
+              <span>Mentions légales</span>
             </div>
           </div>
 
