@@ -28,7 +28,7 @@ export const FAQS = [
   },
   {
     question: "Vais-je recevoir un rapport personnalisé ?",
-    answer: "Oui. Les réponses soumises sont analysées pour générer des recommandations adaptées à votre situation."
+    answer: "Oui. Les réponses soumises sont analysées pour générer des recommandations adaptées à ta situation."
   },
   {
     question: "On a aucune compétence technique. C'est un problème ?",
@@ -36,10 +36,10 @@ export const FAQS = [
   },
   {
     question: "Combien de temps faut-il consacrer à cet audit ?",
-    answer: "L'évaluation initiale sur cette page prend moins de 2 minutes. Si vous décidez de passer à l'audit approfondi, cela nécessite seulement deux réunions de 45 minutes avec votre équipe clé afin de ne pas perturber vos opérations courantes."
+    answer: "L'évaluation initiale sur cette page prend moins de 2 minutes. Si tu décides de passer à l'audit approfondi, cela nécessite seulement deux réunions de 45 minutes avec ton équipe clé afin de ne pas perturber tes opérations courantes."
   },
   {
     question: "Mes données d'entreprise restent-elles confidentielles ?",
-    answer: "Absolument. La sécurité de vos données est notre priorité. Toutes les informations partagées durant le Bilan IA ou l'analyse automatisée sont couvertes par notre charte de confidentialité stricte et ne sont jamais revendues ou exploitées à des fins d'entraînement tierce."
+    answer: "Absolument. La sécurité de tes données est notre priorité. Toutes les informations partagées durant le Bilan IA ou l'analyse automatisée sont couvertes par notre charte de confidentialité stricte et ne sont jamais revendues ou exploitées à des fins d'entraînement tierce."
   }
 ];

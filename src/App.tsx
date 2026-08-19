@@ -114,7 +114,7 @@ export default function App() {
                 href="#faq"
                 className="text-gray-300 hover:text-[#ef8113] hover:underline transition-colors font-medium"
               >
-                Comment vos données sont traitées →
+                Comment tes données sont traitées →
               </a>
             </div>
 
