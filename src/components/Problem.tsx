@@ -8,7 +8,7 @@ export const Problem: FC = () => {
       icon: RefreshCw,
     },
     {
-      text: "Tu copies des données d'un logiciel à l'autre.",
+      text: "Tu copies des données d’un logiciel à l’autre.",
       icon: Copy,
     },
     {
@@ -16,11 +16,11 @@ export const Problem: FC = () => {
       icon: Users,
     },
     {
-      text: "Tu as l'impression de manquer de temps malgré tes longues journées.",
+      text: "Tu as l’impression de manquer de temps malgré tes longues journées.",
       icon: Clock,
     },
     {
-      text: "Beaucoup de choses dépendent encore de personnes plutôt que d'un système.",
+      text: "Beaucoup de choses dépendent encore de personnes plutôt que d’un système.",
       icon: ShieldAlert,
     },
   ];
@@ -64,7 +64,7 @@ export const Problem: FC = () => {
           {/* Subtitle / Conclusion */}
           <div className="border-t border-white/5 pt-4 mt-2 text-center">
             <p className="text-sm sm:text-base text-gray-300 font-normal leading-relaxed max-w-2xl mx-auto">
-              Si c&apos;est le cas, ton entreprise perd probablement plus de temps et d&apos;argent que tu l&apos;imagines.
+              Si c’est le cas, ton entreprise perd probablement plus de temps et d’argent que tu l’imagines.
             </p>
           </div>
         </div>
@@ -73,10 +73,10 @@ export const Problem: FC = () => {
         <div className="mt-8 bg-gradient-to-r from-[#F47B20]/10 to-transparent border border-white/10 rounded-xl p-6 flex flex-col md:flex-row items-center justify-between gap-5">
           <div className="space-y-1 text-left">
             <h4 className="text-base font-bold text-white tracking-tight">
-              Curieux d&apos;estimer ton potentiel ?
+              Curieux d’estimer ton potentiel ?
             </h4>
             <p className="text-gray-300 text-xs font-light leading-relaxed max-w-2xl">
-              En 2 minutes, le bilan calcule les pertes de temps et d&apos;argent de ton entreprise, estime tes gains potentiels et te transmet un plan d&apos;action sur-mesure.
+              En 2 minutes, le bilan calcule les pertes de temps et d’argent de ton entreprise, estime tes gains potentiels et te transmet un plan d’action sur-mesure.
             </p>
           </div>
           <a

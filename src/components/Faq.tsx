@@ -20,7 +20,7 @@ export default function Faq() {
             Questions fréquentes
           </h2>
           <p className="text-gray-300 text-sm max-w-lg mx-auto font-light">
-            Tout ce qu&apos;il faut savoir sur le Bilan IA
+            Tout ce qu’il faut savoir sur le Bilan IA
           </p>
         </div>
 
@@ -35,8 +35,10 @@ export default function Faq() {
               >
                 <button
                   id={`faq-btn-${index}`}
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-panel-${index}`}
                   onClick={() => toggleFaq(index)}
-                  className="w-full text-left px-6 py-5 flex items-center justify-between gap-4 hover:bg-white/5 transition-colors cursor-pointer"
+                  className="w-full text-left px-6 py-5 flex items-center justify-between gap-4 hover:bg-white/5 transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47B20]/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[#111a2e]"
                 >
                   <span className="font-display font-medium text-sm sm:text-base text-white">
                     {faq.question}
@@ -50,6 +52,7 @@ export default function Faq() {
 
                 {/* Animated Answer panel */}
                 <div
+                  id={`faq-panel-${index}`}
                   className={`transition-all duration-300 ease-in-out ${
                     isOpen ? "max-h-[300px] border-t border-white/5" : "max-h-0"
                   } overflow-hidden`}

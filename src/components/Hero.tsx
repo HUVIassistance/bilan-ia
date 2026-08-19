@@ -36,8 +36,8 @@ export default function Hero() {
 
           {/* Main Premium Heading made bigger and centered */}
           <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-tight max-w-5xl">
-            Combien de temps et d&apos;argent ton entreprise <br className="hidden md:inline" />
-            <span className="text-[#F47B20]">perd-elle chaque année sans l&apos;IA ?</span>
+            Combien de temps et d’argent ton entreprise <br className="hidden md:inline" />
+            <span className="text-[#F47B20]">perd-elle chaque année sans l’IA ?</span>
           </h1>
 
           {/* Subtext - Centered and spacious */}
@@ -66,15 +66,15 @@ export default function Hero() {
             <div className="grid grid-cols-3 gap-6">
               <div>
                 <span className="block font-display font-black text-3xl sm:text-4xl text-[#F47B20]">-15h</span>
-                <span className="text-xs text-gray-400 mt-1.5 block">Par employé / semaine</span>
+                <span className="text-xs text-gray-300 mt-1.5 block">Par employé / semaine</span>
               </div>
               <div className="border-l border-white/5 pl-6">
                 <span className="block font-display font-black text-3xl sm:text-4xl text-white">+45%</span>
-                <span className="text-xs text-gray-400 mt-1.5 block">De gains d&apos;efficacité</span>
+                <span className="text-xs text-gray-300 mt-1.5 block">De gains d’efficacité</span>
               </div>
               <div className="border-l border-white/5 pl-6">
                 <span className="block font-display font-black text-3xl sm:text-4xl text-white">-15%</span>
-                <span className="text-xs text-gray-400 mt-1.5 block">Coûts d'opération</span>
+                <span className="text-xs text-gray-300 mt-1.5 block">Coûts d’opération</span>
               </div>
             </div>
 
@@ -100,7 +100,7 @@ export default function Hero() {
                     <div className="w-3 h-3 rounded-full bg-yellow-500" />
                     <div className="w-3 h-3 rounded-full bg-green-500" />
                   </div>
-                  <span className="text-[10px] font-mono text-gray-400">huvi_bilan_motor_v1.ts</span>
+                  <span className="text-xs font-mono text-gray-300">huvi_bilan_motor_v1.ts</span>
                 </div>
 
                 {/* Audit preview fields */}
@@ -111,7 +111,7 @@ export default function Hero() {
                     <span className="text-red-400 text-xl font-bold">⚠️</span>
                     <div className="text-left">
                       <p className="text-xs font-semibold text-white">Pertes financières détectées</p>
-                      <p className="text-[11px] text-gray-300 mt-0.5">Saisie administrative manuelle répétitive : <strong>12.5 heures perdues</strong> par semaine.</p>
+                      <p className="text-xs text-gray-300 mt-0.5">Saisie administrative manuelle répétitive : <strong>12.5 heures perdues</strong> par semaine.</p>
                     </div>
                   </div>
 
@@ -122,15 +122,15 @@ export default function Hero() {
                         <Zap className="w-4 h-4" />
                       </div>
                       <div className="text-left">
-                        <p className="text-xs font-semibold text-white">Calculateur d&apos;efficacité</p>
-                        <p className="text-[11px] text-gray-400">Automatisation & IA</p>
+                        <p className="text-xs font-semibold text-white">Calculateur d’efficacité</p>
+                        <p className="text-xs text-gray-300">Automatisation & IA</p>
                       </div>
                     </div>
                     <span className="text-[#F47B20] font-display font-extrabold text-lg">+35% ROI</span>
                   </div>
 
                   {/* Code placeholder snippet representing automatic workflow */}
-                  <div className="bg-black/40 rounded-xl p-3.5 font-mono text-[11px] text-emerald-400/90 whitespace-pre leading-relaxed border border-white/5 text-left">
+                  <div className="bg-black/40 rounded-xl p-3.5 font-mono text-xs text-emerald-400/90 whitespace-pre leading-relaxed border border-white/5 text-left">
                     {`// Automate clients follow-up
 const leads = await getInboundEmails();
 for (const lead of leads) {

@@ -15,7 +15,7 @@ export default function Features() {
         
         {/* Section Heading - Made tighter */}
         <div className="text-center max-w-3xl mx-auto mb-10 space-y-2">
-          <p className="text-[#F47B20] font-mono text-[10px] font-bold uppercase tracking-widest">
+          <p className="text-[#F47B20] font-mono text-xs font-bold uppercase tracking-widest">
             Contenu du bilan
           </p>
           <h2 className="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">
@@ -46,7 +46,7 @@ export default function Features() {
                 </div>
 
                 {/* Description */}
-                <p className="text-xs text-gray-400 leading-relaxed font-light">
+                <p className="text-xs text-gray-300 leading-relaxed font-light">
                   {feat.description}
                 </p>
               </div>

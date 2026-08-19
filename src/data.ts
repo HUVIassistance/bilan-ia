@@ -1,12 +1,12 @@
 export const FEATURES = [
   {
     title: "Analyse des pertes",
-    description: "On calcule avec précision la perte d'heures et d'argent liée aux processus manuels répétitifs chaque année.",
+    description: "On calcule avec précision la perte d’heures et d’argent liée aux processus manuels répétitifs chaque année.",
     icon: "AlertTriangle",
   },
   {
     title: "Gains potentiels",
-    description: "Évalue les gains d'efficacité opérationnelle de ton entreprise grâce aux recommandations offertes.",
+    description: "Évalue les gains d’efficacité opérationnelle de ton entreprise grâce aux recommandations offertes.",
     icon: "TrendingUp",
   },
   {
@@ -16,7 +16,7 @@ export const FEATURES = [
   },
   {
     title: "Rapport PDF personnalisé",
-    description: "Obtiens instantanément un plan d'action stratégique personnalisé ciblant spécifiquement la catégorie la plus faible identifiée.",
+    description: "Obtiens instantanément un plan d’action stratégique personnalisé ciblant spécifiquement la catégorie la plus faible identifiée.",
     icon: "FileText",
   }
 ];
@@ -31,15 +31,15 @@ export const FAQS = [
     answer: "Oui. Les réponses soumises sont analysées pour générer des recommandations adaptées à ta situation."
   },
   {
-    question: "On a aucune compétence technique. C'est un problème ?",
-    answer: "Non. Le diagnostic est conçu pour les propriétaires et gestionnaires d'entreprise de services résidentiels, peu importe leur niveau technique."
+    question: "On a aucune compétence technique. C’est un problème ?",
+    answer: "Non. Le diagnostic est conçu pour les propriétaires et gestionnaires d’entreprise de services résidentiels, peu importe leur niveau technique."
   },
   {
     question: "Combien de temps faut-il consacrer à cet audit ?",
-    answer: "L'évaluation initiale sur cette page prend moins de 2 minutes. Si tu décides de passer à l'audit approfondi, cela nécessite seulement deux réunions de 45 minutes avec ton équipe clé afin de ne pas perturber tes opérations courantes."
+    answer: "L’évaluation initiale sur cette page prend moins de 2 minutes. Si tu décides de passer à l’audit approfondi, cela nécessite seulement deux réunions de 45 minutes avec ton équipe clé afin de ne pas perturber tes opérations courantes."
   },
   {
-    question: "Mes données d'entreprise restent-elles confidentielles ?",
-    answer: "Absolument. La sécurité de tes données est notre priorité. Toutes les informations partagées durant le Bilan IA ou l'analyse automatisée sont couvertes par notre charte de confidentialité stricte et ne sont jamais revendues ou exploitées à des fins d'entraînement tierce."
+    question: "Mes données d’entreprise restent-elles confidentielles ?",
+    answer: "Absolument. La sécurité de tes données est notre priorité. Toutes les informations partagées durant le Bilan IA ou l’analyse automatisée sont couvertes par notre charte de confidentialité stricte et ne sont jamais revendues ou exploitées à des fins d’entraînement tierce."
   }
 ];

@@ -49,8 +49,8 @@ export default function App() {
             <h2 className="font-display font-bold text-4xl sm:text-5xl text-white tracking-tight">
               Complète ton <span className="text-[#F47B20]">Bilan IA gratuit</span>
             </h2>
-            <p className="text-gray-400 text-sm sm:text-base font-light max-w-2xl mx-auto leading-relaxed">
-              Mesure tes pertes de temps, calcule tes gains potentiels, cible tes 3 priorités d&apos;intégration et reçois ton rapport PDF personnalisé selon ta catégorie la plus faible.
+            <p className="text-gray-300 text-sm sm:text-base font-light max-w-2xl mx-auto leading-relaxed">
+              Mesure tes pertes de temps, calcule tes gains potentiels, cible tes 3 priorités d’intégration et reçois ton rapport PDF personnalisé selon ta catégorie la plus faible.
             </p>
           </div>
 
@@ -68,7 +68,7 @@ export default function App() {
                   <div className="w-3 h-3 rounded-full bg-green-500/70" />
                 </div>
                 <div className="h-6 w-px bg-white/10 hidden sm:block" />
-                <span className="text-[11px] text-gray-400 font-mono hidden sm:inline-block truncate max-w-xs md:max-w-md select-none">
+                <span className="text-xs text-gray-300 font-mono hidden sm:inline-block truncate max-w-xs md:max-w-md select-none">
                   https://huvioptimisation.com/bilan-ia
                 </span>
               </div>
@@ -86,9 +86,9 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-gray-300 text-xs mt-4 font-mono font-medium tracking-wider uppercase">
-                  Chargement de l&apos;Espace Fillout...
+                  Chargement de l’Espace Fillout...
                 </p>
-                <p className="text-gray-500 text-[10px] mt-1">Scurisé et anonymisé via SSL/TLS</p>
+                <p className="text-gray-300 text-xs mt-1">Scurisé et anonymisé via SSL/TLS</p>
               </div>
 
               {/* Real Iframe element loading the form */}
@@ -105,7 +105,7 @@ export default function App() {
             </div>
 
             {/* Premium security Footer of the card */}
-            <div className="px-6 py-4 border-t border-white/5 bg-[#17243A]/45 text-center text-[11px] text-gray-400 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div className="px-6 py-4 border-t border-white/5 bg-[#17243A]/45 text-center text-xs text-gray-300 flex flex-col sm:flex-row items-center justify-between gap-3">
               <span className="flex items-center gap-1.5 justify-center sm:justify-start">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#F47B20] animate-pulse"></span>
                 Traitement stratégique confidentiel. Aucun spam garanti.
@@ -140,7 +140,7 @@ export default function App() {
               </div>
               <div>
                 <span className="text-[#F47B20] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">II. STRATÉGIE</span>
-                <span className="text-xs text-gray-300 font-light block font-sans">Plan d&apos;action ciblé</span>
+                <span className="text-xs text-gray-300 font-light block font-sans">Plan d’action ciblé</span>
               </div>
               <div>
                 <span className="text-[#F47B20] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">III. IMPACT</span>
@@ -153,7 +153,7 @@ export default function App() {
               <div className="h-10 w-auto">
                 <Logo className="h-10 w-auto" />
               </div>
-              <p className="text-[10px] text-gray-400 font-light leading-relaxed text-left md:text-right">
+              <p className="text-xs text-gray-300 font-light leading-relaxed text-left md:text-right">
                 Bâtir des systèmes<br />
                 qui bâtissent des<br />
                 entreprises
@@ -163,7 +163,7 @@ export default function App() {
           </div>
 
           {/* Copyright information */}
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-gray-500 font-light">
+          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-300 font-light">
             <p>© 2026 Bilan IA - Propulsé par Huvi Optimisation. Tous droits réservés.</p>
             <div className="flex gap-6">
               <a href="#" className="hover:text-gray-300 transition-colors">Politique de confidentialité</a>
