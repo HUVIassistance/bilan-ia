@@ -11,7 +11,7 @@ export default function App() {
   const filloutUrl = "https://huvi-bilan-ia.zite.so";
 
   return (
-    <div className="min-h-screen bg-[#253551] text-white">
+    <div className="min-h-screen bg-[#111a2e] text-white">
       {/* Premium Header */}
       <Header />
 
@@ -27,27 +27,27 @@ export default function App() {
       {/* Main interactive Bilan Section (Sleek Centered Fillout Form) */}
       <section 
         id="wizard" 
-        className="py-16 bg-[#253551] relative overflow-hidden"
+        className="py-16 bg-[#111a2e] relative overflow-hidden"
       >
-        <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#ef8113]/5 rounded-full blur-[120px] pointer-events-none" />
+        <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#F47B20]/5 rounded-full blur-[120px] pointer-events-none" />
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           
           {/* Section title - Minimalist and extremely direct to avoid redundancy with the Hero */}
           <div className="text-center max-w-3xl mx-auto mb-8 space-y-4">
             <div className="flex flex-wrap justify-center gap-2 mb-2">
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide bg-[#ef8113]/10 border border-[#ef8113]/25 text-[#ef8113]">
+              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide bg-[#F47B20]/10 border border-[#F47B20]/25 text-[#F47B20]">
                 Personnalisé
               </span>
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide bg-[#ef8113]/10 border border-[#ef8113]/25 text-[#ef8113]">
+              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide bg-[#F47B20]/10 border border-[#F47B20]/25 text-[#F47B20]">
                 Sans engagement
               </span>
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide bg-[#ef8113]/10 border border-[#ef8113]/25 text-[#ef8113]">
+              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide bg-[#F47B20]/10 border border-[#F47B20]/25 text-[#F47B20]">
                 2 minutes
               </span>
             </div>
             <h2 className="font-display font-bold text-4xl sm:text-5xl text-white tracking-tight font-sans">
-              Complète ton <span className="text-[#ef8113]">Bilan IA gratuit</span>
+              Complète ton <span className="text-[#F47B20]">Bilan IA gratuit</span>
             </h2>
             <p className="text-gray-400 text-sm sm:text-base font-light max-w-2xl mx-auto leading-relaxed">
               Mesure tes pertes de temps, calcule tes gains potentiels, cible tes 3 priorités d&apos;intégration et reçois ton rapport PDF personnalisé selon ta catégorie la plus faible.
@@ -57,10 +57,10 @@ export default function App() {
           {/* Centered Fillout Frame Card Container */}
           <div 
             id="fillout-card"
-            className="bg-[#253551]/95 backdrop-blur-md rounded-3xl border border-white/10 overflow-hidden shadow-2xl relative transition-all duration-300 hover:border-white/20"
+            className="bg-[#111a2e]/95 backdrop-blur-md rounded-3xl border border-white/10 overflow-hidden shadow-2xl relative transition-all duration-300 hover:border-white/20"
           >
             {/* Window Top Navigation Simulation bar */}
-            <div className="flex items-center justify-between px-6 py-4.5 border-b border-white/10 bg-[#182337]/60">
+            <div className="flex items-center justify-between px-6 py-4.5 border-b border-white/10 bg-[#17243A]/60">
               <div className="flex items-center gap-4">
                 <div className="flex items-center gap-1.5">
                   <div className="w-3 h-3 rounded-full bg-red-500/70" />
@@ -75,13 +75,13 @@ export default function App() {
             </div>
 
             {/* Frame/Form Embed Display Section */}
-            <div className="w-full h-[660px] bg-[#182337]/50 relative overflow-hidden">
+            <div className="w-full h-[660px] bg-[#17243A]/50 relative overflow-hidden">
               
               {/* Spinner Background placeholder rendering */}
-              <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#182337]/60 -z-10">
+              <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#17243A]/60 -z-10">
                 <div className="relative">
-                  <div className="absolute inset-0 bg-[#ef8113]/25 rounded-full blur-xl scale-125 animate-pulse" />
-                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#ef8113] to-amber-500 flex items-center justify-center animate-spin duration-3000 shadow-md">
+                  <div className="absolute inset-0 bg-[#F47B20]/25 rounded-full blur-xl scale-125 animate-pulse" />
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#F47B20] to-amber-500 flex items-center justify-center animate-spin duration-3000 shadow-md">
                     <Cpu className="w-7 h-7 text-white" />
                   </div>
                 </div>
@@ -105,14 +105,14 @@ export default function App() {
             </div>
 
             {/* Premium security Footer of the card */}
-            <div className="px-6 py-4 border-t border-white/5 bg-[#182337]/45 text-center text-[11px] text-gray-400 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div className="px-6 py-4 border-t border-white/5 bg-[#17243A]/45 text-center text-[11px] text-gray-400 flex flex-col sm:flex-row items-center justify-between gap-3">
               <span className="flex items-center gap-1.5 justify-center sm:justify-start">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#ef8113] animate-pulse"></span>
+                <span className="w-1.5 h-1.5 rounded-full bg-[#F47B20] animate-pulse"></span>
                 Traitement stratégique confidentiel. Aucun spam garanti.
               </span>
               <a
                 href="#faq"
-                className="text-gray-300 hover:text-[#ef8113] hover:underline transition-colors font-medium"
+                className="text-gray-300 hover:text-[#F47B20] hover:underline transition-colors font-medium"
               >
                 Comment tes données sont traitées →
               </a>
@@ -127,7 +127,7 @@ export default function App() {
       <Faq />
 
       {/* SLEEK CORE THEME FOOTER */}
-      <footer className="bg-[#182337] border-t border-white/10 relative">
+      <footer className="bg-[#17243A] border-t border-white/10 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center justify-between pb-8 border-b border-white/5">
@@ -135,15 +135,15 @@ export default function App() {
             {/* Header Columns details from Sleek Theme definition */}
             <div className="md:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-8">
               <div>
-                <span className="text-[#ef8113] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">I. DIAGNOSTIC</span>
+                <span className="text-[#F47B20] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">I. DIAGNOSTIC</span>
                 <span className="text-xs text-gray-300 font-light block">Analyse sur-mesure</span>
               </div>
               <div>
-                <span className="text-[#ef8113] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">II. STRATÉGIE</span>
+                <span className="text-[#F47B20] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">II. STRATÉGIE</span>
                 <span className="text-xs text-gray-300 font-light block font-sans">Plan d&apos;action ciblé</span>
               </div>
               <div>
-                <span className="text-[#ef8113] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">III. IMPACT</span>
+                <span className="text-[#F47B20] font-bold text-xs uppercase mb-1.5 tracking-wider block font-mono">III. IMPACT</span>
                 <span className="text-xs text-gray-300 font-light block">Optimisation des marges</span>
               </div>
             </div>

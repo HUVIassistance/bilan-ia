@@ -18,7 +18,7 @@ export default function Header() {
       id="header-nav"
       className={`fixed top-0 left-0 w-full z-40 transition-all duration-300 ${
         isScrolled
-          ? "bg-[#182337]/95 backdrop-blur-md border-b border-white/5 py-3 shadow-lg"
+          ? "bg-[#17243A]/95 backdrop-blur-md border-b border-white/5 py-3 shadow-lg"
           : "bg-transparent py-4"
       }`}
     >
@@ -34,7 +34,7 @@ export default function Header() {
             <a
               id="cta-nav"
               href="#wizard"
-              className="inline-flex items-center gap-2 bg-[#ef8113] hover:bg-[#f09436] text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition-all shadow-md hover:shadow-lg hover:shadow-[#ef8113]/25 cursor-pointer active:scale-95 whitespace-nowrap"
+              className="inline-flex items-center gap-2 bg-[#F47B20] hover:bg-[#ff9242] text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition-all shadow-md hover:shadow-lg hover:shadow-[#F47B20]/25 cursor-pointer active:scale-95 whitespace-nowrap"
             >
               Calculer mes pertes
               <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />

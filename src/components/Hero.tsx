@@ -2,9 +2,9 @@ import { ArrowRight, Bot, Cpu, TrendingUp, Zap } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden bg-[#253551]">
+    <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden bg-[#111a2e]">
       {/* Background Decorative Circles/Glows */}
-      <div className="absolute top-1/4 left-1/10 w-96 h-96 bg-[#ef8113]/10 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/10 w-96 h-96 bg-[#F47B20]/10 rounded-full blur-[100px] pointer-events-none" />
       <div className="absolute bottom-10 right-1/10 w-80 h-80 bg-blue-500/10 rounded-full blur-[100px] pointer-events-none" />
 
       {/* Grid pattern overlay */}
@@ -23,13 +23,13 @@ export default function Hero() {
           
           {/* Elegant multi-pill badges directly inspired by the Nexus-style reference image, using pure brand colors */}
           <div className="flex flex-wrap gap-2.5 items-center justify-center">
-            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide bg-[#ef8113]/15 border border-[#ef8113]/35 text-[#ef8113]">
+            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide bg-[#F47B20]/15 border border-[#F47B20]/35 text-[#F47B20]">
               Services résidentiels
             </span>
-            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide bg-[#ef8113]/20 border border-[#ef8113]/40 text-[#ef8113]">
+            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide bg-[#F47B20]/20 border border-[#F47B20]/40 text-[#F47B20]">
               Construction
             </span>
-            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide bg-[#ef8113]/10 border border-[#ef8113]/25 text-[#ef8113]">
+            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide bg-[#F47B20]/10 border border-[#F47B20]/25 text-[#F47B20]">
               PME Services
             </span>
           </div>
@@ -37,7 +37,7 @@ export default function Hero() {
           {/* Main Premium Heading made bigger and centered */}
           <h1 className="font-display font-black text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-tight max-w-5xl">
             Combien de temps et d&apos;argent ton entreprise <br className="hidden md:inline" />
-            <span className="text-[#ef8113]">perd-elle chaque année sans l&apos;IA ?</span>
+            <span className="text-[#F47B20]">perd-elle chaque année sans l&apos;IA ?</span>
           </h1>
 
           {/* Subtext - Centered and spacious */}
@@ -49,7 +49,7 @@ export default function Hero() {
           <div className="flex justify-center pt-4 w-full">
             <a
               href="#wizard"
-              className="inline-flex items-center justify-center gap-2 bg-[#ef8113] hover:bg-[#f09436] text-white px-8 py-4 rounded-xl font-extrabold text-xs uppercase tracking-wider transition-all transform hover:-translate-y-0.5 shadow-lg shadow-[#ef8113]/20 cursor-pointer active:scale-95 text-center w-full sm:w-auto"
+              className="inline-flex items-center justify-center gap-2 bg-[#F47B20] hover:bg-[#ff9242] text-white px-8 py-4 rounded-xl font-extrabold text-xs uppercase tracking-wider transition-all transform hover:-translate-y-0.5 shadow-lg shadow-[#F47B20]/20 cursor-pointer active:scale-95 text-center w-full sm:w-auto"
             >
               Remplir le bilan
               <ArrowRight className="w-4 h-4" />
@@ -65,7 +65,7 @@ export default function Hero() {
           <div className="lg:col-span-6 space-y-8">
             <div className="grid grid-cols-3 gap-6">
               <div>
-                <span className="block font-display font-black text-3xl sm:text-4xl text-[#ef8113]">-15h</span>
+                <span className="block font-display font-black text-3xl sm:text-4xl text-[#F47B20]">-15h</span>
                 <span className="text-xs text-gray-400 mt-1.5 block">Par employé / semaine</span>
               </div>
               <div className="border-l border-white/5 pl-6">
@@ -88,10 +88,10 @@ export default function Hero() {
             <div className="relative w-full max-w-[420px]">
               
               {/* Decorative accent shadows */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-[#ef8113]/20 to-blue-500/20 rounded-2xl filter blur-2xl transform rotate-3 scale-105 pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-[#F47B20]/20 to-blue-500/20 rounded-2xl filter blur-2xl transform rotate-3 scale-105 pointer-events-none" />
 
               {/* Main Card */}
-              <div className="relative bg-[#182337]/90 border border-white/10 rounded-2xl p-6 shadow-2xl backdrop-blur-md w-full">
+              <div className="relative bg-[#17243A]/90 border border-white/10 rounded-2xl p-6 shadow-2xl backdrop-blur-md w-full">
                 
                 {/* Header */}
                 <div className="flex items-center justify-between pb-4 border-b border-white/5">
@@ -116,9 +116,9 @@ export default function Hero() {
                   </div>
 
                   {/* Recommendation metric */}
-                  <div className="bg-[#ef8113]/10 border border-[#ef8113]/20 rounded-xl p-4 flex items-center justify-between">
+                  <div className="bg-[#F47B20]/10 border border-[#F47B20]/20 rounded-xl p-4 flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                      <div className="p-2 bg-[#ef8113]/25 rounded-lg text-[#ef8113]">
+                      <div className="p-2 bg-[#F47B20]/25 rounded-lg text-[#F47B20]">
                         <Zap className="w-4 h-4" />
                       </div>
                       <div className="text-left">
@@ -126,7 +126,7 @@ export default function Hero() {
                         <p className="text-[11px] text-gray-400">Automatisation & IA</p>
                       </div>
                     </div>
-                    <span className="text-[#ef8113] font-display font-extrabold text-lg">+35% ROI</span>
+                    <span className="text-[#F47B20] font-display font-extrabold text-lg">+35% ROI</span>
                   </div>
 
                   {/* Code placeholder snippet representing automatic workflow */}
@@ -142,7 +142,7 @@ for (const lead of leads) {
                   {/* CTA linked to the form */}
                   <a
                     href="#wizard"
-                    className="w-full bg-[#ef8113] hover:bg-[#f09436] active:scale-[0.98] text-white py-2.5 rounded-xl text-xs font-semibold transition-all text-center flex items-center justify-center gap-2 cursor-pointer shadow-lg shadow-[#ef8113]/20"
+                    className="w-full bg-[#F47B20] hover:bg-[#ff9242] active:scale-[0.98] text-white py-2.5 rounded-xl text-xs font-semibold transition-all text-center flex items-center justify-center gap-2 cursor-pointer shadow-lg shadow-[#F47B20]/20"
                   >
                     Remplir mon bilan
                     <Cpu className="w-3.5 h-3.5 text-white" />
@@ -153,7 +153,7 @@ for (const lead of leads) {
               </div>
 
               {/* Float widgets */}
-              <div className="absolute -top-6 -right-6 bg-gradient-to-r from-[#ef8113] to-[#f09436] text-white p-3 rounded-xl shadow-lg flex items-center gap-2 transform rotate-3 hover:rotate-0 transition-transform hidden sm:flex">
+              <div className="absolute -top-6 -right-6 bg-gradient-to-r from-[#F47B20] to-[#ff9242] text-white p-3 rounded-xl shadow-lg flex items-center gap-2 transform rotate-3 hover:rotate-0 transition-transform hidden sm:flex">
                 <TrendingUp className="w-4 h-4" />
                 <span className="text-xs font-bold leading-none">ROI Moyen : +400%</span>
               </div>

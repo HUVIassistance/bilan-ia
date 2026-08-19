@@ -6,9 +6,9 @@
   --font-display: 'Outfit', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
-  --color-brand-bg: #253551;
-  --color-brand-secondary: #ef8113;
-  --color-brand-accent: #f09436;
+  --color-brand-bg: #111a2e;
+  --color-brand-secondary: #F47B20;
+  --color-brand-accent: #ff9242;
 }
 
 /* Custom Scrollbar */
@@ -16,14 +16,14 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #182337;
+  background: #17243A;
 }
 ::-webkit-scrollbar-thumb {
-  background: #ef8113;
+  background: #F47B20;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #f09436;
+  background: #ff9242;
 }
 
 /* Custom smooth transitions */

@@ -10,12 +10,12 @@ const iconMap: Record<string, any> = {
 
 export default function Features() {
   return (
-    <section id="advantages" className="py-12 bg-[#253551] relative">
+    <section id="advantages" className="py-12 bg-[#111a2e] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Heading - Made tighter */}
         <div className="text-center max-w-3xl mx-auto mb-10 space-y-2">
-          <p className="text-[#ef8113] font-mono text-[10px] font-bold uppercase tracking-widest">
+          <p className="text-[#F47B20] font-mono text-[10px] font-bold uppercase tracking-widest">
             Contenu du bilan
           </p>
           <h2 className="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">
@@ -33,14 +33,14 @@ export default function Features() {
             return (
               <div
                 key={index}
-                className="flex flex-col space-y-2 relative border-l border-white/10 hover:border-[#ef8113]/50 pl-5 py-0.5 transition-colors duration-300 group"
+                className="flex flex-col space-y-2 relative border-l border-white/10 hover:border-[#F47B20]/50 pl-5 py-0.5 transition-colors duration-300 group"
               >
                 {/* Micro Icon & Title Row */}
                 <div className="flex items-center gap-2.5 mb-1">
-                  <div className="w-7 h-7 rounded-lg bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-[#ef8113]/30 transition-all shrink-0">
-                    <IconComponent className="w-3.5 h-3.5 text-[#ef8113]" />
+                  <div className="w-7 h-7 rounded-lg bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-[#F47B20]/30 transition-all shrink-0">
+                    <IconComponent className="w-3.5 h-3.5 text-[#F47B20]" />
                   </div>
-                  <h3 className="font-display font-semibold text-sm sm:text-base text-white tracking-tight group-hover:text-[#ef8113] transition-colors">
+                  <h3 className="font-display font-semibold text-sm sm:text-base text-white tracking-tight group-hover:text-[#F47B20] transition-colors">
                     {feat.title}
                   </h3>
                 </div>

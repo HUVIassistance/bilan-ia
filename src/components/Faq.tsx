@@ -10,12 +10,12 @@ export default function Faq() {
   };
 
   return (
-    <section id="faq" className="py-20 bg-[#253551] relative">
+    <section id="faq" className="py-20 bg-[#111a2e] relative">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Heading */}
         <div className="text-center mb-16 space-y-4">
-          <HelpCircle className="w-10 h-10 text-[#ef8113] mx-auto opacity-90" />
+          <HelpCircle className="w-10 h-10 text-[#F47B20] mx-auto opacity-90" />
           <h2 className="font-display font-bold text-3xl text-white tracking-tight">
             Questions fréquentes
           </h2>
@@ -31,7 +31,7 @@ export default function Faq() {
             return (
               <div
                 key={index}
-                className="bg-[#253551]/60 border border-white/5 rounded-2xl overflow-hidden transition-all duration-200"
+                className="bg-[#111a2e]/60 border border-white/5 rounded-2xl overflow-hidden transition-all duration-200"
               >
                 <button
                   id={`faq-btn-${index}`}
@@ -42,7 +42,7 @@ export default function Faq() {
                     {faq.question}
                   </span>
                   <ChevronDown
-                    className={`w-5 h-5 text-[#ef8113] transition-transform duration-300 shrink-0 ${
+                    className={`w-5 h-5 text-[#F47B20] transition-transform duration-300 shrink-0 ${
                       isOpen ? "transform rotate-180" : ""
                     }`}
                   />
