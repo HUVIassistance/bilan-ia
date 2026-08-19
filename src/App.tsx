@@ -46,7 +46,7 @@ export default function App() {
                 2 minutes
               </span>
             </div>
-            <h2 className="font-display font-bold text-4xl sm:text-5xl text-white tracking-tight font-sans">
+            <h2 className="font-display font-bold text-4xl sm:text-5xl text-white tracking-tight">
               Complète ton <span className="text-[#F47B20]">Bilan IA gratuit</span>
             </h2>
             <p className="text-gray-400 text-sm sm:text-base font-light max-w-2xl mx-auto leading-relaxed">

@@ -35,7 +35,7 @@ export default function Hero() {
           </div>
 
           {/* Main Premium Heading made bigger and centered */}
-          <h1 className="font-display font-black text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-tight max-w-5xl">
+          <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-tight max-w-5xl">
             Combien de temps et d&apos;argent ton entreprise <br className="hidden md:inline" />
             <span className="text-[#F47B20]">perd-elle chaque année sans l&apos;IA ?</span>
           </h1>
