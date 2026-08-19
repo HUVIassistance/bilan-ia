@@ -2,11 +2,7 @@ import { useState, useEffect } from "react";
 import { ArrowRight } from "lucide-react";
 import Logo from "./Logo";
 
-interface HeaderProps {
-  onStartAudit: () => void;
-}
-
-export default function Header({ onStartAudit }: HeaderProps) {
+export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -35,14 +31,14 @@ export default function Header({ onStartAudit }: HeaderProps) {
 
           {/* Call to Action Button */}
           <div>
-            <button
+            <a
               id="cta-nav"
-              onClick={onStartAudit}
+              href="#wizard"
               className="inline-flex items-center gap-2 bg-[#ef8113] hover:bg-[#f09436] text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl font-medium text-xs sm:text-sm transition-all shadow-md hover:shadow-lg hover:shadow-[#ef8113]/25 cursor-pointer active:scale-95 whitespace-nowrap"
             >
               Calculer mes pertes
               <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-            </button>
+            </a>
           </div>
         </div>
       </div>

@@ -1,10 +1,6 @@
 import { ArrowRight, Bot, Cpu, TrendingUp, Zap } from "lucide-react";
 
-interface HeroProps {
-  onStartAudit: () => void;
-}
-
-export default function Hero({ onStartAudit }: HeroProps) {
+export default function Hero() {
   return (
     <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden bg-[#253551]">
       {/* Background Decorative Circles/Glows */}
