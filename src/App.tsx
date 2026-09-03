@@ -8,8 +8,8 @@ import Logo from "./components/Logo";
 
 export default function App() {
   // Fillout URL configuration (Hardcoded for maximum security and locking)
-  const filloutUrl = "https://huvi-bilan-ia.zite.so";
-
+  const filloutUrl = "https://huvi-bilan-ia.zite.so" + window.location.search;
+  
   return (
     <div className="min-h-screen bg-[#111a2e] text-white">
       {/* Premium Header */}
